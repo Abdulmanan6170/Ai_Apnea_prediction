@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Generated model outputs
+/outputs/
+/predictions.csv
+
+# Local ECG dataset files
+/data/
+/ECG_P1/
+/ECG_P1.zip
+
+# Common tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

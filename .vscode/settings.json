@@ -1,0 +1,10 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "chat.tools.terminal.autoApprove": {
+        "/^& 'e:\\\\proj_iiitd\\\\\\.venv\\\\Scripts\\\\python\\.exe' -c \"import zipfile,xml\\.etree\\.ElementTree as ET; p=r'e:\\\\proj_iiitd\\\\Take-Home_Assignment_P1\\.docx'; z=zipfile\\.ZipFile\\(p\\); root=ET\\.fromstring\\(z\\.read\\('word/document\\.xml'\\)\\); ns=\\{'w':'http://schemas\\.openxmlformats\\.org/wordprocessingml/2006/main'\\}; print\\('\\\\n'\\.join\\(''\\.join\\(t\\.text or '' for t in para\\.findall\\('\\.//w:t',ns\\)\\) for para in root\\.findall\\('\\.//w:p',ns\\)\\)\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "&": true
+    }
+}
